@@ -1,1 +1,1 @@
-iex ((new-object net.webclient).DownloadString'https://raw.githubusercontent.com/HELaCon/ImageSetup/master/InstallChoco.ps1')
+iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/HELaCon/ImageSetup/master/InstallChoco.ps1')
